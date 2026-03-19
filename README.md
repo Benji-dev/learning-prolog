@@ -1,0 +1,2 @@
+# learning-prolog
+Logic based
